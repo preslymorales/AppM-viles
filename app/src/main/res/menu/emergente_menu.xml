@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/pop_copiar_imagen"
+        android:title="Copiar Imagen" />
+    <item
+        android:id="@+id/pop_guardar_imagen"
+        android:title="Guardar imagen como" />
+    <item
+        android:id="@+id/pop_herramientas"
+        android:title="Mas herramientas" />
+</menu>
